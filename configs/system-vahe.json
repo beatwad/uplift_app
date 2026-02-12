@@ -1,0 +1,7 @@
+{
+    "database": {
+        "root_path": "/home/alex/Courses/Karpov_Courses/Hard_ML/part_3/lesson_5/L5_app_live/data/"
+    },
+    "runs_root_path": "/home/alex/Courses/Karpov_Courses/Hard_ML/part_3/lesson_5/L5_app_live/runs",
+    "artifacts_root_path": "/home/alex/Courses/Karpov_Courses/Hard_ML/part_3/lesson_5/L5_app_live/artifacts"
+}
