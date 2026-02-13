@@ -66,12 +66,12 @@ if __name__ == "__main__":
     uplift = metrics.uplift_at_k()
 
     try:
-        with open("metric.json", "r") as f:
+        with open("metrics.json", "r") as f:
             metric_file = json.load(f)
     except FileNotFoundError:
         metric_file = {}
 
     metric_file[run_id] = {"ate": ate, "uplift": uplift}
 
-    with open("metric.json", "w") as f:
+    with open("metrics.json", "w") as f:
         json.dump(metric_file, f, indent=4)

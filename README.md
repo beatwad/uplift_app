@@ -13,7 +13,7 @@ This repository contains a minimal pipeline for running an uplift-based marketin
 - **data/**: input data (CSV/Parquet) required by `run.py`  
 - **artifacts/**: model and transformation configs/artifacts (e.g. `n1_serving_extract_config.json`)  
 - **result_campaign.csv**: example campaign result file (one row per client)  
-- **metric.json**: JSON file where metrics for each run are accumulated
+- **metrics.json**: JSON file where metrics for each run are accumulated
 
 ## Dependencies
 
@@ -54,7 +54,7 @@ python -m uplift_campaign.run \
 
 Arguments:
 
-- **`--run-id`**: identifier for the run (used as a key in `metric.json` and for directory names under `runs_root_path`)  
+- **`--run-id`**: identifier for the run (used as a key in `metrics.json` and for directory names under `runs_root_path`)  
 - **`--config`**: path to experiment config (e.g. `configs/basic_exp300.json`)  
 - **`--system-config`**: path to system config with data and artifacts paths (e.g. `configs/system-vahe.json`)  
 - **`--date-to`**: cutoff date for data extraction (string, passed into the pipeline; e.g. `2019-03-19`)  
@@ -65,7 +65,7 @@ Arguments:
 Running `run.py` produces:
 
 - **campaign result table** (CSV) with assigned treatments and targets (path from `-o/--output`)  
-- **metrics in `metric.json`** with per-run values for:
+- **metrics in `metrics.json`** with per-run values for:
   - `ate`: average treatment effect in business units (uses revenue, discounts, margin, communication cost)  
   - `uplift`: uplift-at-k based on the configured score column and top-k share
 
