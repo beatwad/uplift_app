@@ -4,6 +4,7 @@ This repository contains a minimal pipeline for running an uplift-based marketin
 
 ## Project structure
 
+- **learn.ipynb**: notebook with code for model training, also contains logic for model comparsion using relative ttest
 - **uplift_campaign/**: main package with CLI entry point and campaign logic  
   - **run.py**: script to run a full campaign simulation (data loading → flow → metrics)  
   - **upcampaign/**: internal library (data connection, feature engineering, campaign flow, metrics, utilities)
